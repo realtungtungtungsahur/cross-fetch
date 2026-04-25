@@ -32,7 +32,7 @@ Universal WHATWG Fetch API for Node, Browsers, Workers and React Native. The sce
 - [License](#license)
 - [Author](#author)
 
-* * *
+* * * 
 
 ## Install
 
